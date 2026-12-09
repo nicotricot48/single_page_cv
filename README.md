@@ -2,4 +2,4 @@
 
 ## Description:
 
-Single Page Cv using only HTML
+Single Page CV using only HTML
